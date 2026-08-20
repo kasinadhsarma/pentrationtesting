@@ -1,0 +1,9 @@
+# Downloaded analysis tooling (reproducible, large binaries)
+tools/
+
+# Derived/regenerable decompilation output
+analysis_apktool/
+analysis_jadx/
+
+# APK samples — large binaries, don't belong in version control
+*.apk
